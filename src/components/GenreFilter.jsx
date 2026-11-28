@@ -1,4 +1,4 @@
-const GENRES = ['All', 'Literary Fiction', 'Memoir', 'Drama', 'Poetry', 'Other']
+const GENRES = ['Literary Fiction', 'Non-fiction', 'Memoir', 'True Crime', 'Forensic Science', 'Educational Puzzles', 'Drama', 'Poetry', 'Other']
 
 export default function GenreFilter({ selected, onChange }) {
   return (

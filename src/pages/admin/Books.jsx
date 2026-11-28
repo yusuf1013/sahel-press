@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
 
-const GENRES = ['Literary Fiction', 'Memoir', 'Drama', 'Poetry', 'Other']
+const GENRES = ['Literary Fiction', 'Non-fiction', 'Memoir', 'True Crime', 'Forensic Science', 'Educational Puzzles', 'Drama', 'Poetry', 'Other']
 
 const emptyForm = {
   title: '',
